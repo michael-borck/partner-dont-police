@@ -20,6 +20,60 @@ an unsafe recommendation is deficient. A correct answer reached through a
 method the learner cannot explain may leave an assurance gap. Neither concern
 requires treating all AI use as misconduct.
 
+## Polish is the new average
+
+Fluent prose, sound structure and a tidy layout used to take effort. A marker
+could treat them as a rough sign that the student had worked on the piece. A
+model now supplies all three in seconds, so they no longer indicate much about
+the student. The typical level of surface polish has risen, and it will stay
+risen.
+
+This matters most for rubrics. Criteria that reward grammar, neatness and a
+fluent summary now reward something every student can obtain. One blind study
+at a UK university inserted unedited model-written answers into real
+undergraduate exams. Almost all went undetected, and on average they scored
+above the students' own work.
+<!-- CHECK: Scarfe et al., PLOS ONE, 2024, University of Reading; the detection rate and the grade difference -->
+The finding concerns unsupervised written answers in one discipline. It still
+shows that marks attached to polish can no longer separate students.
+
+Move those marks to what remains hard: a judgement fitted to the case, evidence
+the student has checked, a choice they can defend, and an account of what they
+would do if a fact changed. These are the things the next section's evidence is
+designed to show.
+
+Higher polish does not mean stronger work will stand out unaided. Where
+assessment is unchanged, a careful answer and a generated one can look the
+same, and a marker with forty scripts cannot verify each. Careful work
+separates from fluent filler only where the task asks for something filler
+cannot supply.
+<!-- CHECK: summarised from the author's research notes, "AI Slop and Quality Evolution" (2026); verify the underlying studies before citing any by name -->
+
+Two cautions follow for staff conversations.
+
+First, "AI slop" is a poor word for student work. It names a tool and implies
+a verdict. Describe the deficiency: the recommendation is unsafe, the source
+does not exist, the student cannot explain the method. Weak work and dishonest
+conduct remain different questions, as the
+[integrity chapter](ethics-integrity.qmd) sets out. A student who used a model
+and can defend every choice has met the outcome. A student who wrote every
+word unaided and cannot has not.
+
+Second, the rise in the average helps the students who started furthest
+behind, including those writing in a second language. That is a gain worth
+keeping. Assessment that returns to rewarding polish, or to detecting tools,
+gives it back.
+
+Order also seems to matter. Early evidence suggests that students who attempt
+a problem unaided before turning to a model engage with it more fully than
+those who start with the model. The studies are small and should be read as a
+prompt for your own design, not as settled findings.
+<!-- CHECK: Kosmyna et al., MIT Media Lab preprint, 2025; small sample, not peer reviewed -->
+It supports a simple sequence where the outcome allows: a first attempt, then
+assisted revision, then an independent demonstration. *Conversation, Not
+Delegation* calls the first step AI Last, and its chapter "Staying Critical"
+takes up the wider argument about the word "slop".
+
 ## Three kinds of evidence
 
 **Supported practice** gives students feedback while they learn. Prompts, peers,
